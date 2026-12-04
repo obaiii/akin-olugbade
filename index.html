@@ -92,5 +92,10 @@
 <p class="members">Family members: <a href="https://family.akin-olugbade.com">Family Portal</a> · <a href="https://oba.akin-olugbade.com">O.B.A. Family Corporate Hub</a> <span>(sign-in required)</span></p>
 <p class="small">Contact: <a href="mailto:office@akin-olugbade.com">office@akin-olugbade.com</a></p>
 </div></footer>
+<script>(function(){var st=document.createElement('style');st.textContent='.nw{white-space:nowrap}';document.head.appendChild(st);
+var T='Akin-Olugbade',SKIP='textarea,script,style,option,title,svg,.nw,input,select';
+function fix(root){if(!root||!document.createTreeWalker)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.nodeValue.indexOf(T)>=0&&n.parentElement&&!n.parentElement.closest(SKIP)?1:3}});var L=[];while(w.nextNode())L.push(w.currentNode);
+L.forEach(function(n){var f=document.createDocumentFragment();n.nodeValue.split(/(Akin-Olugbade)/).forEach(function(p){if(p===T){var s=document.createElement('span');s.className='nw';s.textContent=p;f.appendChild(s)}else if(p)f.appendChild(document.createTextNode(p))});n.parentNode.replaceChild(f,n)})}
+fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode&&n.parentNode.nodeType===1)fix(n.parentNode)})})}).observe(document.body,{childList:true,subtree:true})})();</script>
 </body>
 </html>
