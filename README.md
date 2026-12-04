@@ -1,26 +1,12 @@
-# Akin-Olugbade Family Office
+# akin-olugbade.com
 
-Static GitHub Pages-ready website for `akin-olugbade.com`.
+The Akin-Olugbade family's public website, served by GitHub Pages from this repository's main branch.
 
-## Publish
+Public and deliberately brief: the family's Owu heritage, the founder Chief O.B. Akin-Olugbade, his legacy, published works and links to the family trees. No holdings, finances, addresses of family homes or details of living relatives.
 
-1. Create or connect the GitHub repository for this site.
-2. Push the contents of this folder to the repository root.
-3. In GitHub Pages settings, deploy from the main branch root.
-4. Ensure DNS for `akin-olugbade.com` points to GitHub Pages.
+It shares its look with the private Family Portal (family.akin-olugbade.com) and the O.B.A. Family Corporate Hub (oba.akin-olugbade.com): white and cream, palm black and crest gold, in Spectral and Inter.
 
-## Files
-
-- `index.html`
-- `governance.html`
-- `projects.html`
-- `styles.css`
-- `main.js`
-- `CNAME`
-- `.nojekyll`
-
-## Local preview
-
-```bash
-"/Users/lucem-mini/Documents/General Mac Projects/serve-site.sh" akin 8083
-```
+- `index.html` and `styles.css`: the site
+- `assets/crest-*.png`, `favicon.ico`: the crest and tab icons
+- `assets/og-family.png`: the link preview image (bump `?v=` in the meta tags when it changes)
+- `governance.html`, `projects.html`: earlier placeholder pages, now forwarding to the home page
